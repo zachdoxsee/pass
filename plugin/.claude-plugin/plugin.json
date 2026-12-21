@@ -1,0 +1,6 @@
+{
+  "name": "pass",
+  "version": "0.2.0",
+  "description": "Pass a piece of work to someone you paired with, and get it back. Nothing sends without a button press.",
+  "types": "./types/index.d.ts"
+}

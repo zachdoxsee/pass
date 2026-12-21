@@ -1,0 +1,9 @@
+{
+  "name": "pass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test --test-concurrency=1 --test-timeout=120000 \"test/*.spec.ts\"" },
+  "dependencies": { "@number0/iroh": "1.2.0" }
+}
